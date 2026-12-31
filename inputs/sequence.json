@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "fps": 24,
+  "frames": 360,
+  "width": 1920,
+  "height": 1080,
+  "cuts": [
+    {
+      "at": 0,
+      "label": "林隙",
+      "caption": "DUSK"
+    },
+    {
+      "at": 66,
+      "label": "翼鳞",
+      "caption": "SCALES"
+    },
+    {
+      "at": 126,
+      "label": "振翅",
+      "caption": "FLIGHT"
+    },
+    {
+      "at": 186,
+      "label": "标本",
+      "caption": "IMAGO"
+    },
+    {
+      "at": 252,
+      "label": "片名",
+      "caption": "TITLE"
+    }
+  ],
+  "defaults": {
+    "line1": "MOTH",
+    "line2": "HOUR",
+    "edition": 7,
+    "seed": 2719,
+    "palette": "ember"
+  },
+  "inks": {
+    "ember": [
+      "#0c1719",
+      "#213c3b",
+      "#62897c",
+      "#acc4a7",
+      "#ede5c7",
+      "#dca361",
+      "#da5632",
+      "#842f22",
+      "#151114"
+    ],
+    "indigo": [
+      "#0f1124",
+      "#282346",
+      "#59608a",
+      "#a3b4d0",
+      "#f4e6c9",
+      "#deb876",
+      "#e38a66",
+      "#973e48",
+      "#100f1e"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f7f5">
+<title>蛾时 / Moth Hour · 片头工作台</title>
+<style>__CSS__</style>
+</head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 46 35" width="39" height="30" aria-hidden="true"><path fill="currentColor" d="M0 0Q18 5 23 16Q28 5 46 0Q45 16 34 19Q39 29 29 33L23 21L17 33Q7 29 12 19Q1 16 0 0Z"/><circle cx="13" cy="12" r="2.8" fill="#fff"/><circle cx="33" cy="12" r="2.8" fill="#fff"/></svg><b>蛾时</b><span>片头工作台</span></div>
+ <nav aria-label="文件"><button id="load">载入参数</button><input type="file" id="file" accept=".json,application/json" hidden><button id="save">存为 JSON</button><button id="render" class="action"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 1V10M4 6L8 10L12 6M2 10V14H14V10" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>导出 MP4</span></button></nav>
+</header>
+<main>
+ <section class="desk" aria-label="预览与剪辑">
+  <div class="titles"><h1 id="name">MOTH HOUR</h1><span>1920 × 1080　/　24 FPS　/　15 S</span></div>
+  <div id="viewer"><canvas width="1920" height="1080" role="img" id="screen" aria-label="夜蛾自然短片的当前画面"></canvas><div id="guide" hidden></div></div>
+  <div class="transport">
+   <div><button id="back" title="前一帧（←）" aria-label="前一帧"><svg viewBox="0 0 20 20"><path d="M4 3H6V17H4ZM16 4L7 10L16 16Z"/></svg></button>
+   <button class="mainplay" id="play" aria-label="播放"><svg viewBox="0 0 20 20"><path id="playIcon" d="M5 3L17 10L5 17Z"/></svg></button>
+   <button id="next" title="后一帧（→）" aria-label="后一帧"><svg viewBox="0 0 20 20"><path d="M14 3H16V17H14ZM4 4L13 10L4 16Z"/></svg></button></div>
+   <output id="tc">00:00:00:00</output>
+   <span id="index"></span><button id="png" title="无参考线的原始画面">保存 PNG</button>
+  </div>
+  <div id="track"><label for="seek" class="sr">定位到帧</label><input type="range" id="seek" min="0" max="359" value="0" step="1"><div id="segments"></div></div>
+  <div class="bottom"><label><input type="checkbox" id="safe"> 标题安全框</label><label><input type="checkbox" id="loop"> 循环</label><span>空格　播放 / 暂停　　 ← →　逐帧</span></div>
+ </section>
+ <aside>
+  <form id="fields">
+   <fieldset id="params">
+   <legend>片头参数</legend>
+   <label for="a">片名第一行</label><input id="a" required type="text" autocomplete="off" spellcheck="false" maxlength="6" value="MOTH" aria-describedby="char">
+   <label for="b">片名第二行</label><input id="b" required type="text" autocomplete="off" spellcheck="false" maxlength="6" value="HOUR" aria-describedby="char">
+   <p id="char">每行 2–6 个英文字母，用内置字形排版。</p>
+   <div class="pair"><label>集号<input id="num" type="number" required min="1" max="99" value="7" inputmode="numeric"></label><label>纹理种子<input id="seed" required type="number" min="1" max="999999" value="2719" inputmode="numeric"></label></div>
+   <label for="pal">色版</label><select id="pal"><option value="ember">余烬　/　Ember</option><option value="indigo">靛蓝　/　Indigo</option></select>
+   <div id="inks" aria-hidden="true"></div>
+   <div class="pair actions"><button type="button" id="reset">恢复原版</button><button type="submit" class="action" id="apply">应用并看尾版</button></div>
+   </fieldset>
+  </form>
+  <section class="status"><div><strong>输出</strong><span>AVC　/　无声</span></div><progress max="360" value="0" hidden></progress><p role="status" id="notice" aria-live="polite">正在绘制图版…</p></section>
+ </aside>
+</main>
+<footer>FIELD NOTES　 /　 07 <span>离线渲染　·　参数与影像只保留在此设备</span></footer>
+<script>__JS__</script>
+</body></html>

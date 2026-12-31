@@ -1,0 +1,21 @@
+Linux 6.8.0-111-generic x86_64
+Python 3.10.12
+Playwright 1.66.1 / Chromium 161.0.8219.4
+python3 reference/build.py --check
+python3 acceptance/check_ui.py --capture
+python3 acceptance/movie_check.py --capture
+
+BUILT 43132 bytes
+MATCH 43132 bytes
+Studio 161.0.8219.4
+PNG decoded exact True PNG container equality False
+15 frame fingerprints / 10 reverse seeks / 9 viewport widths / 8 invalid imports / cancel OK
+MP4 exported by UI and last frame decoded by browser
+Checks 94 PASS
+MP4 | AVC | 1920x1080 | video tracks 1 | audio tracks 0 | 24/1 | 360 samples | 15.000 s | sync samples [0, 17, 34, 48, 65, 66, 83, 96, 113, 126, 143, 144, 161, 178, 186, 192, 209, 226, 240, 252, 269, 286, 288, 305, 322, 336, 353]
+FFmpeg decode | 360 unique pictures | timeline vs decoded RGB at 160x90 | max MAE 4.1876 | mean MAE 2.5681
+Preview set complete
+9b1e79842e870244351fc5e849a40d31ea55cb5186d19c2af3fbec0eeb870760  dist/Moth-Hour.html
+06d63a4f5ef420906f879c145b3ff7d356e680e06a2b82b7e6b8c79e3df604c7  dist/Moth-Hour.mp4
+
+Exit 0
